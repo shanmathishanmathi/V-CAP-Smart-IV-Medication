@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V-CAP - Smart IV Medication Cap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>V-CAP</h1>
+        <p>Smart IV Medication Safety System</p>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <h2>Medicine Monitoring Dashboard</h2>
+
+            <label>Medicine Name</label>
+            <input type="text" id="medicine"
+                   placeholder="Enter medicine name">
+
+            <label>Detected Medicine Colour</label>
+            <select id="medicineColour">
+                <option value="">Select Colour</option>
+                <option value="green">Green</option>
+                <option value="yellow">Yellow</option>
+                <option value="red">Red</option>
+            </select>
+
+            <button id="checkButton" onclick="checkMedicine()">
+                Check Medicine
+            </button>
+
+            <h3 id="result">Waiting for Detection...</h3>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
